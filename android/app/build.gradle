@@ -111,6 +111,10 @@ dependencies {
     // The version of react-native is set by the React Native Gradle Plugin
     implementation("com.facebook.react:react-android")
 
+   // 🔑 ADD YOUR EXTERNAL NATIVE LIBRARY DEPENDENCY HERE
+    // Note: We use 'implementation' for compile-time dependencies
+    implementation 'com.google.guava:guava:32.1.2-jre' 
+
     if (hermesEnabled.toBoolean()) {
         implementation("com.facebook.react:hermes-android")
     } else {
